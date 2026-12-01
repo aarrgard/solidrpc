@@ -274,7 +274,7 @@ namespace SolidRpc.OpenApi.AspNetCore.Services
 
         public Task<string> ApplicationZipName(CancellationToken cancellationToken = default)
         {
-            var ass = Assembly.GetExecutingAssembly();
+            var ass = Assembly.GetEntryAssembly();
             return Task.FromResult($"{ass.GetName().Name}-{ass.GetName().Version}");
         }
 
